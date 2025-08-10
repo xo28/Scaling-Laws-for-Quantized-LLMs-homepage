@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="Low-Bit Quantization Favors Undertrained LLMs"/>
+  <meta property="og:description" content="Low-Bit Quantization Favors Undertrained LLMs"/>
+  <meta property="og:url" content="https://xo28.github.io/Scaling-Laws-for-Quantized-LLMs-homepage/"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/image/your_banner_image.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+
+  <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+  <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="Data Mixture Reweighting, Bayesian Optimization, Multi-fidelity Bayesian Optimization, Large Language Model">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Low-Bit Quantization Favors Undertrained LLMs</title>
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">Low-Bit Quantization Favors Undertrained LLMs</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">
+                <a href="https://xo28.github.io/" target="_blank">Xu Ouyang</a><sup>1,2</sup>,</span>
+                <span class="author-block">
+                  Tao Ge<sup>2</sup>,
+                </span>
+                  <span class="author-block">
+                    Thomas Hartvigsen<sup>1</sup>,
+                  </span>
+                  <span class="author-block">
+                    Zhisong Zhang<sup>2</sup>,
+                  </span>
+                  <span class="author-block">
+                    Haitao Mi<sup>2</sup>,
+                  </span>
+                  <span class="author-block">
+                    Dong Yu<sup>2</sup>
+                  </span>
+                  </div>
+                  
+                  <div class="is-size-5 publication-authors">
+                    <span class="author-block">📧 ftp8nr@virginia.edu</span>
+                    <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span> -->
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <span class="author-block"><sup>1</sup>University of Virginia, <sup>2</sup>Tencen AI Lab Seattle <br>ACL 2025 Main Conference</span>
+                    <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span> -->
+                  </div>
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- Arxiv PDF link -->
+                      <span class="link-block">
+                        <a href="https://aclanthology.org/2025.acl-long.1555.pdf" target="_blank"
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span>
+
+                  <!-- Github link -->
+                  <span class="link-block">
+                    <a href="https://github.com/xo28/Scaling-Laws-for-Quantized-LLMs" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- ArXiv abstract Link -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2411.17691" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Low-bit quantization improves machine learning model efficiency but surprisingly favors
+undertrained large language models (LLMs).
+Larger models or those trained on fewer tokens
+exhibit less quantization-induced degradation
+(QiD), while smaller, well-trained models face
+significant performance losses. To gain deeper
+insights into this trend, we study over 1500+
+quantized LLM checkpoints of various sizes
+and at different training levels (undertrained or
+fully trained) in a controlled setting, deriving
+scaling laws for understanding the relationship
+between QiD and factors: the number of training tokens, model size and bit width.
+<p>With our derived scaling laws, we propose a
+novel perspective that we can use QiD to measure an LLM’s training levels and determine
+the number of training tokens required for fully
+training LLMs of various sizes. Moreover,
+we use the scaling laws to predict the quantization performance of different-sized LLMs
+trained with 100 trillion tokens. Our projection shows that the low-bit quantization performance of future models, which are expected
+to be trained with over 100 trillion tokens,
+may NOT be desirable. This poses a potential challenge for low-bit quantization in the
+future and highlights the need for awareness of
+a model’s training level when evaluating lowbit quantization research. To facilitate future
+research on this problem, we release all the
+1500+ quantized checkpoints used in this work
+at https://huggingface.co/Xu-Ouyang.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+<!-- Image carousel -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div id="results-carousel" class="carousel results-carousel">
+       <div class="item">
+        <!-- Your image here -->
+        <img src="static/images/quant-general.png" alt="MY ALT TEXT"/>
+        <h2 class="subtitle has-text-centered">
+          Performance of LLMs after low-bit quantization at different sizes and training levels. It is obvious that the
+models which are smaller or trained with more tokens suffer from greater quantization-induced degradation.
+        </h2>
+      </div>
+      <div class="item">
+        <!-- Your image here -->
+        <img src="static/images/total_loss.png" alt="MY ALT TEXT"/>
+        <h2 class="subtitle has-text-centered">
+          We can predict the performance of a quantized LLM as Lossq = Loss<sub>16-bit</sub> + ∆<sub>q</sub>Loss
+        </h2>
+      </div>
+      <div class="item">
+        <!-- Your image here -->
+        <img src="static/images/llama_qwen.png" alt="MY ALT TEXT"/>
+        <h2 class="subtitle has-text-centered">
+         Left: Scaling laws for low-bit quantization, fitted on the LLM checkpoints of the Spectra suite, which are all
+trained with 300B tokens; Right: Actual ∆<sub>q</sub>Loss VS Predicted ∆<sub>q</sub>Loss that is computed based on the scaling laws fitted on Llama and Qwen.
+       </h2>
+     </div>
+     <div class="item">
+      <!-- Your image here -->
+      <img src="static/images/out-of-scope.png" alt="MY ALT TEXT"/>
+      <h2 class="subtitle has-text-centered">
+        Changes in model weights between adjacent checkpoints. Early (undertrained) checkpoints exhibit significant
+weight fluctuations during training, making the model relatively robust to weight variations. Therefore, small changes
+introduced by quantization have a limited impact on the model's performance. In contrast, fully trained checkpoints
+demonstrate very little weight fluctuations during training. As a result, low-bit quantization is likely to push weightsbeyond the narrow range of recent variations, leading to performance degradation or even model collapse.
+      </h2>
+    </div>
+    <div class="item">
+      <!-- Your image here -->
+      <img src="static/images/bitnet.png" alt="MY ALT TEXT"/>
+      <h2 class="subtitle has-text-centered">
+        Training losses of BitNet and its 16-bit counterparts show a trend similar to that of low-bit quantization. They tend to perform well when undertrained but struggle to match the performance of fully trained LLMs.
+      </h2>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+<!-- End image carousel -->
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>@article{ouyang2024low,
+  title={Low-Bit Quantization Favors Undertrained LLMs: Scaling Laws for Quantized LLMs with 100T Training Tokens},
+  author={Ouyang, Xu and Ge, Tao and Hartvigsen, Thomas and Zhang, Zhisong and Mi, Haitao and Yu, Dong},
+  journal={arXiv preprint arXiv:2411.17691},
+  year={2024}
+}</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
